@@ -637,7 +637,7 @@
  },
  {
   "id": "600062900",
-  "title": "UFC Fight Night: Bonfim vs. Brady",
+  "title": "UFC Fight Night: Brady vs. Bonfim",
   "date": "2027-01-23",
   "type": "fn"
  },
@@ -664,5 +664,17 @@
   "title": "UFC 337",
   "date": "2027-02-20",
   "type": "ppv"
+ },
+ {
+  "id": "600063620",
+  "title": "UFC Fight Night: Vegas",
+  "date": "2027-02-27",
+  "type": "fn"
+ },
+ {
+  "id": "600063640",
+  "title": "UFC Fight Night: Japan",
+  "date": "2027-03-27",
+  "type": "fn"
  }
 ]
